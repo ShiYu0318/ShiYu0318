@@ -13,21 +13,21 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ShiYu0318&amp;theme=dark&amp;hide_border=true&amp;background=000000&amp;ring=4A84FF&amp;fire=4A84FF&amp;currStreakLabel=4A84FF" alt="GitHub streak" height="180">
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ShiYu0318&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;bg_color=000000&amp;title_color=4A84FF&amp;icon_color=4A84FF" alt="GitHub stats" height="170">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShiYu0318&amp;theme=github-dark&amp;point=00000000&amp;radius=16#gh-dark-mode-only" alt="GitHub Activity Graph">
-</p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%">
+  <img src="https://streak-stats.demolab.com/?user=ShiYu0318&amp;theme=dark&amp;hide_border=true&amp;background=000000&amp;ring=4A84FF&amp;fire=4A84FF&amp;currStreakLabel=4A84FF" alt="GitHub streak" height="180">
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ShiYu0318/ShiYu0318/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ShiYu0318&amp;theme=github-dark&amp;point=00000000&amp;radius=16&amp;hide_border=true#gh-dark-mode-only" alt="GitHub Activity Graph">
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%">
 </p>
